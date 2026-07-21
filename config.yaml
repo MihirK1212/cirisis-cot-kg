@@ -1,0 +1,29 @@
+seed: 11
+train_split_ratio: 0.8
+max_len_text: 128
+train_batch_size: 4
+validation_batch_size: 4
+test_batch_size: 1
+num_epochs: 3
+
+num_selected_topics: 70
+
+use_lr_scheduler: 1
+apply_gradient_clipping: 1
+
+read_write_gpu_rank: 0
+
+train_bert_topic: false
+
+model_to_use: multimodal_concept_topic_graph
+dataset_to_use: medic_disaster
+
+run_parallel: false
+use_dummy_rank_for_parallel_enabled_model: false
+
+crisis_cot_kg_disable_rgat: false
+crisis_cot_kg_disable_contrastive_loss: false
+crisis_cot_kg_disable_rationale_loss: false
+crisis_cot_kg_disable_cot: false
+crisis_cot_kg_disable_gmcot_graph_bias: false
+crisis_cot_kg_disable_topics: false
