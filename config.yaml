@@ -4,7 +4,7 @@ max_len_text: 128
 train_batch_size: 4
 validation_batch_size: 4
 test_batch_size: 1
-num_epochs: 3
+num_epochs: 60
 
 num_selected_topics: 70
 

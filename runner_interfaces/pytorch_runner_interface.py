@@ -74,7 +74,10 @@ class PytorchRunnerInterface(RunnerInterface):
             batch_predictions.append(prediction)
             batch_targets.append(target)
 
-        if self._config[constants.FIELD_USE_LR_SCHEDULER]:
+        if (
+            self.split_run_type == SplitRunType.TRAIN
+            and self._config[constants.FIELD_USE_LR_SCHEDULER]
+        ):
             self.model_interface.scheduler_step()
         
         epoch_loss = total_loss / num_steps
